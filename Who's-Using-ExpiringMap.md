@@ -7,5 +7,5 @@ If your company or project is using ExpiringMap, please edit this page and let u
 * [ScalePoint](scalepoint.com) uses ExpiringMap in its OAuth Token client.
 * [Workshare](workshare.com) uses ExpiringMap in its Microservices Network Operating System.
 * [RedRoma](http://RedRoma.tech) uses ExpiringMap in its data operations.
-FlexSeries uses ExpiringMap in [FlexCore](https://github.com/FlexSeries/FlexCore).
+* FlexSeries uses ExpiringMap in [FlexCore](https://github.com/FlexSeries/FlexCore).
 * [OTB Project](https://otbproject.github.io/) uses ExpiringMap in its open source chat bot.
