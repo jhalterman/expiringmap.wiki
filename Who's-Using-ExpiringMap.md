@@ -9,3 +9,4 @@ If your company or project is using ExpiringMap, please edit this page and let u
 * [RedRoma](http://RedRoma.tech) uses ExpiringMap in its data operations.
 * FlexSeries uses ExpiringMap in [FlexCore](https://github.com/FlexSeries/FlexCore).
 * [OTB Project](https://otbproject.github.io/) uses ExpiringMap in its open source chat bot.
+* [Helpshift](helpshift.com) uses ExpiringMap in its ticket auto assignment system.
