@@ -1,4 +1,4 @@
-If your company or project is using and enjoying ExpiringMap, please add it to this page (in alphabetical order)!
+If your company or project is using and enjoying ExpiringMap, please add it to this page (alphabetically)!
 
 # Projects
 
