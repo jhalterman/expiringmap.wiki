@@ -1,5 +1,4 @@
-If your company or project is using and enjoying ExpiringMap, please add it to this page (alphabetically)!
-
+If your company or project is using and enjoying ExpiringMap, please add it to this page.
 # Projects
 
 * FlexSeries uses ExpiringMap in [FlexCore](https://github.com/FlexSeries/FlexCore).
