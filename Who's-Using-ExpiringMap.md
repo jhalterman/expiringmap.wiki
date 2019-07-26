@@ -1,7 +1,7 @@
 If your company or project is using and enjoying ExpiringMap, please add it to this page.
 # Projects
 
-* [FlexSeries](https://github.com/FlexSeries/FlexCore).
+* [FlexSeries](https://github.com/FlexSeries/FlexCore)
 * [JDBI](http://jdbi.org/)
 * [OTB Project](https://otbproject.github.io/)
 
@@ -13,14 +13,14 @@ If your company or project is using and enjoying ExpiringMap, please add it to t
 * [Create-net](https://www.create-net.org/research/application-areas/smarti)
 * [Helpshift](http://helpshift.com)
 * [Gluu Federation](http://gluu.org/)
-* [Google](http://google.com) uses ExpiringMap in [Google Cloud Platform](https://cloud.google.com/).
+* [Google](http://google.com) uses ExpiringMap in [Google Cloud Platform](https://cloud.google.com/)
 * [Nuxeo](http://www.nuxeo.com/)
 * [NYPL](http://librarysimplified.org/)
 * [Opennaru](http://www.opennaru.com)
 * [Performant Software](https://www.performantsoftware.com)
 * [RedRoma](http://RedRoma.tech)
 * [retel.io](https://retel.io)
-* [SamsungSDS](https://www.samsungsds.com/us/en/index.html) uses ExpiringMap in [Brightics AI](http://www.brightics.ai/).
+* [SamsungSDS](https://www.samsungsds.com/us/en/index.html) uses ExpiringMap in [Brightics AI](http://www.brightics.ai/)
 * [ScalePoint](scalepoint.com)
 * [Spotify](https://www.spotify.com)
 * [UgCS](https://www.ugcs.com/)
