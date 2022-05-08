@@ -27,6 +27,7 @@ If your company or project is using and enjoying ExpiringMap, please add it to t
 * [Xtra Computing Group](https://github.com/Xtra-Computing)
 * [Webfolder.io](https://webfolder.io/)
 * [Workshare](workshare.com)
+* [Firebolt](https://www.firebolt.io/)
 
 # Government
 
